@@ -91,7 +91,7 @@ export const Key = memo<KeyProps>(({ keyData, isPressed, onKeyPress }) => {
   const getDisplayText = () => {
     if (keyData.displayLabel === '') return '';
     if (keyData.displayLabel.length === 1) {
-      return keyData.displayLabel.toLowerCase();
+      return keyData.displayLabel.toUpperCase();
     }
     return keyData.displayLabel;
   };
