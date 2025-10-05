@@ -115,15 +115,6 @@ export const KeyDisplay = memo<KeyDisplayProps>(({ lastPressedKey, isPressed }) 
           )}
         </div>
       </div>
-      
-      {/* Key info at the bottom */}
-      {lastPressedKey && (
-        <div className="mt-6 text-center">
-          <span className="text-base text-gray-400 font-mono bg-gray-800 px-3 py-1 rounded-lg">
-            {lastPressedKey}
-          </span>
-        </div>
-      )}
     </div>
   );
 });
